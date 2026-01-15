@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@coset-dev/sdk": "^1.0.1",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.8"
+  }
+}

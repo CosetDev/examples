@@ -1,0 +1,30 @@
+{
+    "name": "coset-provider-server-example",
+    "version": "0.0.1",
+    "main": "dist/server.js",
+    "scripts": {
+        "start": "tsc && node dist/server.js",
+        "dev": "ts-node-dev server.ts",
+        "build": "tsc",
+        "test": "jest --runInBand",
+        "lint": "eslint . --ext .ts",
+        "lint:fix": "eslint . --ext .ts --fix",
+        "format": "prettier --write \"**/(*.json|*.ts|*.js)\"",
+        "pm2": "pm2 start dist/server.js --name node --watch"
+    },
+    "author": "oynozan",
+    "license": "MIT",
+    "dependencies": {
+        "@coset-dev/sdk": "^1.0.1",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.7",
+        "express": "^4.21.2"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.17",
+        "@types/express": "^5.0.0",
+        "prettier": "^3.5.3",
+        "ts-jest": "^29.4.6",
+        "ts-node-dev": "^2.0.0"
+    }
+}
