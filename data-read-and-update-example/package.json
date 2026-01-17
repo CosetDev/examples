@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@coset-dev/sdk": "^1.0.1",
+    "@coset-dev/sdk": "^1.0.7",
     "dotenv": "^17.2.3"
   },
   "devDependencies": {

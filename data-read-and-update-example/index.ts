@@ -3,22 +3,23 @@ import { Coset, Networks, PaymentToken } from "@coset-dev/sdk";
 
 dotenv.config();
 
-const oracleAddress = "0xA22248B99ddd30cc2fBAa903ad8d970C135270E7";
+const privateKey = process.env.PRIVATE_KEY as `0x${string}`;
 
 const coset = new Coset(
     Networks.MANTLE_TESTNET,
     PaymentToken.USDC,
-    oracleAddress,
-    process.env.PRIVATE_KEY as `0x${string}`
+    "0x128AeC01a0103f5c526E69EF3da2C48339971327",
+    privateKey
 );
 
 async function main() {
     const data = await coset.read();
-
-    // Update the data
+    console.log("Old Data", data);
+    await new Promise(resolve => setTimeout(resolve, 10_000));
     const newData = await coset.update();
-
-    console.log(data, newData);
+    console.log("New Data", newData);
 }
 
-main();
+main().catch(error => {
+    console.error(error);
+});
